@@ -164,4 +164,26 @@ main{
 
 .news-source {
     margin-block: 8px;
+
+}
+
+@media (max-width: 768px) {
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .search-bar {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .news-input {
+        width: 100%;
+    }
 }
